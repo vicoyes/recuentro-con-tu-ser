@@ -5,19 +5,709 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Landing inicial de Recuentro con tu ser."
+      content="Reencuentro con tu Ser 2026 — un proceso de 4 meses con Transi Aracil, psicóloga, para atravesar los bloqueos que se repiten en tu vida. Grupo pequeño, 8 mentorías 1:1, trabajo corporal."
     />
-    <title>Recuentro con tu ser</title>
+    <title>Reencuentro con tu Ser 2026 — Transi Aracil</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Lato:wght@300;400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,300,0,0"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="./src/styles.css" />
   </head>
   <body>
-    <main class="page-shell">
+    <!-- SVG sprite: motivo mariposa, uso decorativo puntual (ver design.md §9) -->
+    <svg width="0" height="0" style="position: absolute">
+      <symbol id="butterfly" viewBox="0 0 200 160">
+        <path
+          d="M100 40 C70 -10 10 0 4 45 C0 80 45 95 100 60 C155 95 200 80 196 45 C190 0 130 -10 100 40 Z
+             M100 78 C78 60 30 68 26 100 C22 130 60 140 100 108 C140 140 178 130 174 100 C170 68 122 60 100 78 Z"
+          fill="currentColor"
+        />
+        <line x1="100" y1="20" x2="100" y2="130" stroke="currentColor" stroke-width="3" />
+      </symbol>
+    </svg>
+
+    <header class="site-header">
+      <div class="container-wide">
+        <a href="#top" class="brand">
+          <img src="./src/assets/img/transi-logo.png" alt="Transi Aracil — Psicóloga Gestalt" />
+          <span class="brand-name">Transi Aracil<span>Psicóloga · Reencuentro con tu Ser</span></span>
+        </a>
+        <a href="#inversion" class="btn btn-primary header-cta">
+          Quiero asegurar mi plaza
+        </a>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- ============ 1. HERO ============ -->
       <section class="hero" aria-labelledby="hero-title">
-        <p class="eyebrow">Nuevo proyecto</p>
-        <h1 id="hero-title">Recuentro con tu ser</h1>
-        <p class="lead">Hola mundo</p>
+        <div class="hero-ring r1" aria-hidden="true"></div>
+        <div class="hero-ring r2" aria-hidden="true"></div>
+        <svg class="motif-butterfly gold" style="top: 40px; left: -60px" aria-hidden="true">
+          <use href="#butterfly" width="340" height="340" />
+        </svg>
+        <div class="container relative">
+          <div class="hero-grid">
+            <div>
+              <p class="eyebrow">Reencuentro con tu Ser · 2026</p>
+              <h1 id="hero-title">
+                Un proceso de 4 meses para <em class="accent">atravesar</em>
+              </h1>
+              <p class="hero-subtitle">—no solo entender— los bloqueos que se repiten en tu vida.</p>
+              <p class="lead">
+                Acompañamiento directo con Transi Aracil, psicóloga, en un grupo pequeño de 18 personas máximo, con 8 mentorías individuales, trabajo corporal y un recorrido guiado por las etapas que aún siguen hablando dentro de ti.
+              </p>
+              <p class="lead">
+                Si llevas tiempo sabiendo qué te ocurre, pero sigues reaccionando desde el mismo lugar, este proceso no viene a darte más teoría. Viene a ayudarte a llevar ese saber al cuerpo.
+              </p>
+              <div class="hero-actions btn-row">
+                <a href="#metodo" class="btn btn-primary">
+                  Ver cómo funciona
+                  <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+            <div class="hero-media">
+              <div class="arch-frame">
+                <img
+                  class="warm-filter"
+                  src="./src/assets/img/transi-portrait-1.jpg"
+                  alt="Transi Aracil, psicóloga y creadora de Reencuentro con tu Ser"
+                  width="768"
+                  height="646"
+                />
+              </div>
+              <div class="hero-badge">
+                <span class="material-symbols-outlined" aria-hidden="true">diversity_3</span>
+                <span>
+                  <strong>Máx. 18 personas</strong>
+                  <small>8 mentorías 1:1 incluidas</small>
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 2. CUANDO SABES MUCHO, PERO ALGO SIGUE IGUAL ============ -->
+      <section class="section-alt section-sm" aria-labelledby="s2-title">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow gold">¿Te reconoces aquí?</p>
+            <h2 id="s2-title">Cuando sabes mucho, pero algo sigue igual</h2>
+            <p class="lead">Quizá te reconoces en alguna de estas frases:</p>
+          </div>
+
+          <ul class="resonance-list">
+            <li>
+              <span class="material-symbols-outlined" aria-hidden="true">psychology</span>
+              Llevo años en terapia y sigo tropezando con la misma piedra.
+            </li>
+            <li>
+              <span class="material-symbols-outlined" aria-hidden="true">psychology</span>
+              Entiendo de dónde vienen mis patrones, pero no consigo dejar de repetirlos.
+            </li>
+            <li>
+              <span class="material-symbols-outlined" aria-hidden="true">psychology</span>
+              He leído, he hecho cursos, he probado herramientas, y aun así algo no termina de colocarse.
+            </li>
+            <li>
+              <span class="material-symbols-outlined" aria-hidden="true">psychology</span>
+              Me cuesta sostenerme cuando aparece el miedo, la culpa o la necesidad de agradar.
+            </li>
+            <li>
+              <span class="material-symbols-outlined" aria-hidden="true">psychology</span>
+              Siento que una parte joven de mí sigue tomando decisiones en mi vida adulta.
+            </li>
+          </ul>
+
+          <div class="resonance-close">
+            <p>No es falta de voluntad.</p>
+            <p>No es que no hayas trabajado suficiente.</p>
+            <p class="final">A veces, lo que se comprendió con la cabeza todavía no ha podido ser atravesado por el cuerpo.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 3. POR QUÉ LO QUE PROBASTE NO LLEGÓ AL FONDO ============ -->
+      <section aria-labelledby="s3-title">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow">Sin culpa, sin atajos</p>
+            <h2 id="s3-title">Por qué lo que probaste no llegó al fondo</h2>
+            <p class="lead">
+              Muchas personas llegan a este proceso después de haber hecho un trabajo personal serio. No vienen desde cero. Vienen cansadas de entender mucho y cambiar poco.
+            </p>
+          </div>
+
+          <div class="reasons-grid">
+            <article class="reason-card">
+              <span class="reason-number">1</span>
+              <h3>Se quedó en lo cognitivo</h3>
+              <p>Comprender tu historia ayuda, pero no siempre cambia la respuesta automática del cuerpo. Hay memorias que no se reorganizan solo hablando de ellas.</p>
+            </article>
+            <article class="reason-card">
+              <span class="reason-number">2</span>
+              <h3>Fueron procesos sueltos</h3>
+              <p>Un taller aquí, una sesión allá, un curso grabado después. Piezas útiles, sí, pero sin un recorrido sostenido que acompañe lo que aparece en cada etapa.</p>
+            </article>
+            <article class="reason-card">
+              <span class="reason-number">3</span>
+              <h3>No había acceso real a quien sostiene el método</h3>
+              <p>En un proceso profundo necesitas presencia, ajuste y mirada clínica. No solo contenido. Necesitas que alguien pueda acompañarte cuando lo que emerge no encaja en una plantilla.</p>
+            </article>
+          </div>
+
+          <p class="reasons-close">
+            <strong>Reencuentro con tu Ser 2026</strong> está diseñado para pasar del saber al cuerpo, con estructura, grupo pequeño y acompañamiento directo.
+          </p>
+
+          <div class="btn-row" style="margin-top: var(--space-6)">
+            <a href="#metodo" class="btn btn-outline">Conocer el método</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 4. EL MÉTODO ============ -->
+      <section id="metodo" class="section-alt" aria-labelledby="s4-title">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow gold">El método</p>
+            <h2 id="s4-title">Un recorrido por lo que aún sigue presente</h2>
+            <p class="lead">
+              Durante 4 meses recorrerás las etapas principales de tu historia interna, no para quedarte en el pasado, sino para reconocer qué sigue actuando hoy.
+            </p>
+          </div>
+
+          <div class="method-grid">
+            <div>
+              <ol class="timeline">
+                <li class="timeline-step">
+                  <span class="timeline-dot" aria-hidden="true">1</span>
+                  <h3>Niñez</h3>
+                  <p>Mirarás las primeras formas de adaptación, pertenencia, miedo, necesidad y protección que aprendiste.</p>
+                </li>
+                <li class="timeline-step">
+                  <span class="timeline-dot" aria-hidden="true">2</span>
+                  <h3>Adolescencia</h3>
+                  <p>Reconocerás dónde se formaron partes de tu identidad, tus límites, tu deseo y tu forma de buscar aprobación.</p>
+                </li>
+                <li class="timeline-step">
+                  <span class="timeline-dot" aria-hidden="true">3</span>
+                  <h3>Adultez</h3>
+                  <p>Observarás cómo esos patrones aparecen ahora en tus vínculos, decisiones, trabajo, pareja, cuerpo y autoestima.</p>
+                </li>
+                <li class="timeline-step">
+                  <span class="timeline-dot" aria-hidden="true">4</span>
+                  <h3>Tu forma de ser hoy</h3>
+                  <p>Integrarás lo vivido para relacionarte contigo desde más presencia, responsabilidad y autoridad interna.</p>
+                </li>
+              </ol>
+
+              <div class="method-note">
+                <span class="material-symbols-outlined" aria-hidden="true">spa</span>
+                <p>El trabajo corporal está presente desde el inicio. No se trata solo de recordar ni de analizar. El cuerpo recuerda, y también necesita participar en el cambio.</p>
+              </div>
+
+              <div class="btn-row" style="margin-top: var(--space-6)">
+                <a href="#incluye" class="btn btn-primary">Ver qué incluye</a>
+              </div>
+            </div>
+
+            <div class="method-video">
+              <div class="video-thumb" data-vimeo-id="1198210290" role="button" tabindex="0" aria-label="Reproducir vídeo: Transi presenta el método Reencuentro con tu Ser">
+                <img
+                  class="warm-filter"
+                  src="./src/assets/img/transi-meditando.jpg"
+                  alt="Transi Aracil presentando el método del programa"
+                  loading="lazy"
+                />
+                <span class="video-play" aria-hidden="true">
+                  <span class="material-symbols-outlined">play_arrow</span>
+                </span>
+                <span class="video-caption">Transi presenta el método · vídeo</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 5. QUÉ INCLUYE ============ -->
+      <section id="incluye" aria-labelledby="s5-title">
+        <div class="container">
+          <div class="section-head center">
+            <p class="eyebrow">Qué incluye el programa</p>
+            <h2 id="s5-title">Todo lo necesario para que el proceso no se quede en teoría</h2>
+            <p class="lead">
+              Reencuentro con tu Ser 2026 incluye acompañamiento directo, estructura y espacio suficiente para que el proceso no se quede en teoría.
+            </p>
+          </div>
+
+          <div class="includes-grid">
+            <article class="include-card">
+              <span class="include-icon"><span class="material-symbols-outlined" aria-hidden="true">favorite</span></span>
+              <div>
+                <h3>8 mentorías individuales 1:1 con Transi</h3>
+                <p>Sesiones personales de 1 hora para trabajar lo que aparece en tu historia concreta, con ajuste individual y seguimiento.</p>
+              </div>
+            </article>
+            <article class="include-card">
+              <span class="include-icon"><span class="material-symbols-outlined" aria-hidden="true">groups</span></span>
+              <div>
+                <h3>Grupo pequeño de 18 personas máximo</h3>
+                <p>Un espacio cuidado donde el grupo funciona como espejo, sostén y contenedor. Sin masificación.</p>
+              </div>
+            </article>
+            <article class="include-card">
+              <span class="include-icon"><span class="material-symbols-outlined" aria-hidden="true">forum</span></span>
+              <div>
+                <h3>WhatsApp directo durante el proceso</h3>
+                <p>Canal de acompañamiento para dudas, integración y seguimiento entre sesiones, dentro de los límites del programa.</p>
+              </div>
+            </article>
+            <article class="include-card">
+              <span class="include-icon"><span class="material-symbols-outlined" aria-hidden="true">spa</span></span>
+              <div>
+                <h3>Trabajo somático y corporal</h3>
+                <p>Prácticas guiadas para reconocer cómo se expresa tu historia en el cuerpo y aprender a acompañar lo que emerge.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="stat-row">
+            <div>
+              <strong>26h</strong>
+              <span>de atención directa, en total</span>
+            </div>
+            <div>
+              <strong>8h</strong>
+              <span>de mentoría individual</span>
+            </div>
+            <div>
+              <strong>18h</strong>
+              <span>de sesiones grupales</span>
+            </div>
+          </div>
+          <p class="microcopy" style="text-align: center; margin-top: var(--space-4)">
+            A esto se suma el acompañamiento entre sesiones y la estructura completa del recorrido de 4 meses.
+          </p>
+
+          <div class="btn-row" style="justify-content: center; margin-top: var(--space-6)">
+            <a href="#hablar" class="btn btn-outline">Hablar antes de reservar</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 6. HABLAR ANTES DE RESERVAR ============ -->
+      <section id="hablar" class="section-sm" aria-labelledby="s6-title">
+        <div class="container">
+          <div class="talk-band">
+            <div class="arch-frame">
+              <img
+                class="warm-filter"
+                src="./src/assets/img/transi-escucha.jpg"
+                alt="Transi Aracil, disponible para hablar antes de que reserves tu plaza"
+                loading="lazy"
+              />
+            </div>
+            <div>
+              <p class="eyebrow">Antes de reservar</p>
+              <h2 id="s6-title">Hablar antes de reservar</h2>
+              <p class="lead">
+                Si sientes que este proceso puede ser para ti, pero necesitas hablarlo antes, puedes solicitar una conversación previa.
+              </p>
+              <p>
+                No quiero que entres por impulso. Quiero que entres si de verdad tiene sentido para tu momento, tu historia y tu disponibilidad emocional.
+              </p>
+              <div class="btn-row" style="margin-top: var(--space-5)">
+                <a href="#contacto" class="btn btn-primary">
+                  Hablar con Transi antes de reservar
+                  <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 7. TESTIMONIOS ============ -->
+      <section class="section-alt" aria-labelledby="s7-title">
+        <div class="container">
+          <div class="section-head center">
+            <p class="eyebrow gold">Alumnos · testimonios</p>
+            <h2 id="s7-title">Lo que cuentan quienes ya atravesaron el proceso</h2>
+            <p class="lead">Testimonios reales de alumnos de ediciones anteriores de Reencuentro con tu Ser, en sus propias palabras. Clic en cualquiera para reproducirlo.</p>
+          </div>
+
+          <div class="video-carousel" role="region" aria-roledescription="carrusel" aria-label="Testimonios en vídeo">
+            <button class="carousel-nav prev" type="button" aria-label="Testimonio anterior">
+              <span class="material-symbols-outlined" aria-hidden="true">chevron_left</span>
+            </button>
+
+            <div class="video-strip" id="videoStrip">
+              <button
+                class="video-thumb"
+                data-vimeo-id="954995349"
+                type="button"
+                aria-label="Reproducir testimonio en vídeo de un alumno"
+              >
+                <img src="./src/assets/img/testimonio-1.jpg" alt="" loading="lazy" />
+                <span class="video-play" aria-hidden="true"><span class="material-symbols-outlined">play_arrow</span></span>
+                <span class="video-caption">Alumno · edición anterior</span>
+              </button>
+              <button
+                class="video-thumb"
+                data-vimeo-id="954995383"
+                type="button"
+                aria-label="Reproducir testimonio en vídeo de una alumna"
+              >
+                <img src="./src/assets/img/testimonio-2.jpg" alt="" loading="lazy" />
+                <span class="video-play" aria-hidden="true"><span class="material-symbols-outlined">play_arrow</span></span>
+                <span class="video-caption">Alumna · edición anterior</span>
+              </button>
+              <button
+                class="video-thumb"
+                data-vimeo-id="954994859"
+                type="button"
+                aria-label="Reproducir testimonio en vídeo de un alumno"
+              >
+                <img src="./src/assets/img/testimonio-3.jpg" alt="" loading="lazy" />
+                <span class="video-play" aria-hidden="true"><span class="material-symbols-outlined">play_arrow</span></span>
+                <span class="video-caption">Alumno · edición anterior</span>
+              </button>
+              <button
+                class="video-thumb"
+                data-vimeo-id="954995462"
+                type="button"
+                aria-label="Reproducir testimonio en vídeo de Patricia"
+              >
+                <img src="./src/assets/img/testimonio-5.jpg" alt="" loading="lazy" />
+                <span class="video-play" aria-hidden="true"><span class="material-symbols-outlined">play_arrow</span></span>
+                <span class="video-caption">Patricia · alumna</span>
+              </button>
+              <button
+                class="video-thumb"
+                data-vimeo-id="954995312"
+                type="button"
+                aria-label="Reproducir testimonio en vídeo de un alumno"
+              >
+                <img src="./src/assets/img/testimonio-6.jpg" alt="" loading="lazy" />
+                <span class="video-play" aria-hidden="true"><span class="material-symbols-outlined">play_arrow</span></span>
+                <span class="video-caption">Alumno · edición anterior</span>
+              </button>
+            </div>
+
+            <button class="carousel-nav next" type="button" aria-label="Siguiente testimonio">
+              <span class="material-symbols-outlined" aria-hidden="true">chevron_right</span>
+            </button>
+          </div>
+
+          <div class="carousel-dots" id="videoDots"></div>
+
+          <div class="btn-row" style="justify-content: center; margin-top: var(--space-7)">
+            <a href="#inversion" class="btn btn-primary">Quiero empezar mi proceso</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 8. QUIÉN ES TRANSI ============ -->
+      <section aria-labelledby="s8-title">
+        <div class="container">
+          <div class="bio-grid">
+            <button
+              class="arch-frame bio-video"
+              type="button"
+              data-youtube-id="MIWrBBMYxI4"
+              aria-label="Ver el vídeo: la historia de Transi"
+            >
+              <img
+                class="warm-filter"
+                src="./src/assets/img/transi-presencia.jpg"
+                alt="Transi Aracil, psicóloga Gestalt y creadora de Transi Psicología Integral"
+                loading="lazy"
+              />
+              <span class="video-play" aria-hidden="true">
+                <span class="material-symbols-outlined">play_arrow</span>
+              </span>
+              <span class="video-caption">Mi historia · vídeo</span>
+            </button>
+            <div>
+              <p class="eyebrow gold">Quién te acompaña</p>
+              <h2 id="s8-title">Soy Transi Aracil</h2>
+              <p class="lead">Psicóloga Gestalt y creadora de Transi Psicología Integral.</p>
+              <p>
+                Acompaño procesos terapéuticos y de crecimiento personal desde una mirada integradora, donde la historia, el cuerpo, los vínculos y la conciencia de uno mismo no se separan.
+              </p>
+              <p>
+                Mi trabajo no consiste en darte respuestas rápidas. Consiste en acompañarte a reconocer lo que atraviesas, sostenerlo con presencia y encontrar una forma más adulta y honesta de relacionarte contigo.
+              </p>
+
+              <div class="bio-stats">
+                <div>
+                  <strong>30</strong>
+                  <span>años como psicóloga</span>
+                </div>
+                <div>
+                  <strong>10</strong>
+                  <span>ediciones anteriores de este programa</span>
+                </div>
+                <div>
+                  <strong>18</strong>
+                  <span>personas máx. por grupo</span>
+                </div>
+              </div>
+
+              <div class="bio-disclaimer">
+                Este programa no sustituye una psicoterapia individual ni un tratamiento médico o psiquiátrico. Si estás atravesando una crisis aguda o necesitas atención clínica específica, revisaremos si este espacio es adecuado para ti antes de confirmar tu plaza.
+              </div>
+              <!-- TODO cliente: añadir nº de colegiación oficial antes de publicar (design.md / copy.md lo marcan como pendiente de confirmar) -->
+
+              <div class="btn-row" style="margin-top: var(--space-6)">
+                <a href="#faq" class="btn btn-outline">Resolver dudas frecuentes</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 9. FAQ ============ -->
+      <section id="faq" class="section-alt" aria-labelledby="s9-title">
+        <div class="container">
+          <div class="section-head center">
+            <p class="eyebrow">Preguntas frecuentes</p>
+            <h2 id="s9-title">Antes de dar el paso</h2>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item">
+              <summary>
+                ¿Cuál es el precio total del programa?
+                <span class="material-symbols-outlined" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="faq-answer">
+                El precio del programa es de €1555. Si pagas de una sola vez, te quedas en €1333 (descuento de €222 por pronto pago, sin pasar por Klarna). También puedes financiar el total con Klarna en 2, 3 o 4 cuotas con tu tarjeta. Ambos modos de pago dan acceso al mismo programa.
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>
+                ¿Hay política de reembolso?
+                <span class="material-symbols-outlined" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="faq-answer">
+                Sí. Tienes una garantía de 14 días desde el inicio del programa. Si al comenzar sientes que no encaja contigo, puedes solicitar la devolución dentro de ese plazo, según las condiciones indicadas en la sección de garantía.
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>
+                ¿Cuánta dedicación semanal necesito?
+                <span class="material-symbols-outlined" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="faq-answer">
+                La dedicación media estimada es de 2 a 3 horas semanales, contando sesiones, prácticas e integración personal. Algunas semanas pueden remover más que otras, por eso conviene entrar en un momento en el que puedas darte cierto espacio.
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>
+                ¿Puedo hacerlo si ya estoy en terapia?
+                <span class="material-symbols-outlined" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="faq-answer">
+                Sí, en muchos casos puede ser compatible. Este programa puede complementar un proceso terapéutico individual, siempre que tu situación clínica lo permita. Si tienes dudas, lo revisaremos antes de reservar.
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>
+                ¿Y si no encajo en el grupo?
+                <span class="material-symbols-outlined" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="faq-answer">
+                El grupo será pequeño y cuidado. La conversación previa permite valorar si este es el espacio adecuado para ti y para el resto de participantes. No todas las personas están en el momento adecuado para un proceso grupal, y eso también se respeta.
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>
+                ¿El formato es online o presencial?
+                <span class="material-symbols-outlined" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="faq-answer">
+                El programa está diseñado en formato online. Las sesiones grupales y mentorías se realizan por videollamada, con indicaciones claras para que puedas hacer el trabajo desde un espacio privado y tranquilo.
+              </div>
+            </details>
+          </div>
+
+          <div class="btn-row" style="justify-content: center; margin-top: var(--space-7)">
+            <a href="#inversion" class="btn btn-primary">Ver opciones de inscripción</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 10. INVERSIÓN ============ -->
+      <section id="inversion" aria-labelledby="s10-title">
+        <div class="container">
+          <div class="pricing-context">
+            <p class="eyebrow gold">Inversión</p>
+            <h2 id="s10-title">Para poner la inversión en contexto</h2>
+            <ul class="anchor-list">
+              <li><span class="material-symbols-outlined" aria-hidden="true" style="font-size: 18px">remove</span> Terapia individual semanal, 4 meses ≈ €1200 (sin grupo, sin acceso directo, sin trabajo corporal)</li>
+              <li><span class="material-symbols-outlined" aria-hidden="true" style="font-size: 18px">remove</span> Constelaciones familiares individuales ≈ €150 por sesión</li>
+              <li><span class="material-symbols-outlined" aria-hidden="true" style="font-size: 18px; color: var(--color-primary)">favorite</span> Aquí: 4 meses, 8 mentorías 1:1, grupo de 18 máx., trabajo somático y ≈26h de atención directa con quien diseñó el método</li>
+            </ul>
+          </div>
+
+          <div class="pricing-grid">
+            <article class="price-card featured">
+              <span class="price-badge">Recomendada</span>
+              <h3>Pago único</h3>
+              <p class="price-amount">€1333</p>
+              <span class="price-save">Ahorras €222 por pronto pago</span>
+              <ul class="price-features">
+                <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span>Sin intermediarios, sin intereses, sin cuotas</li>
+                <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span>Plaza asegurada al instante</li>
+                <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span>Entras al proceso sin pagos pendientes</li>
+              </ul>
+              <a href="#contacto" class="btn btn-primary">Pagar €1333 ahora</a>
+            </article>
+
+            <article class="price-card">
+              <h3>Financiación con Klarna</h3>
+              <p class="price-amount">€1555</p>
+              <span class="price-save" style="background: var(--color-cream-dark); color: var(--color-ink-soft)">Klarna gestiona la financiación con tu tarjeta</span>
+              <div class="price-installments">
+                <div>2 cuotas &nbsp;·&nbsp; 2 × €777</div>
+                <div>3 cuotas &nbsp;·&nbsp; 3 × €518,33</div>
+                <div>4 cuotas &nbsp;·&nbsp; 4 × €388,80</div>
+              </div>
+              <ul class="price-features">
+                <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span>Klarna evalúa y aprueba en minutos</li>
+                <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span>Mismo programa, mismo acompañamiento</li>
+              </ul>
+              <a href="#contacto" class="btn btn-outline">Pagar con Klarna</a>
+            </article>
+          </div>
+
+          <p class="pricing-note">
+            Elige la opción que mejor encaje con tu momento. Ambas desbloquean el mismo programa, con el mismo acompañamiento. El precio no compra solo contenido: compra estructura, acompañamiento directo, grupo reducido y un proceso diseñado para atravesar lo que llevas tiempo intentando resolver.
+          </p>
+
+          <div class="btn-row" style="justify-content: center; margin-top: var(--space-6)">
+            <a href="#garantia" class="btn btn-outline">Quiero asegurar mi plaza</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 11. GARANTÍA Y PLAZAS ============ -->
+      <section id="garantia" class="section-sm" aria-labelledby="s11-title">
+        <div class="container">
+          <div class="guarantee-band">
+            <svg class="motif-butterfly" style="top: -60px; right: -40px" aria-hidden="true">
+              <use href="#butterfly" width="300" height="300" />
+            </svg>
+            <div class="relative">
+              <p class="eyebrow" style="background: rgba(253,251,247,.1); color: var(--color-gold-light)">Garantía y plazas</p>
+              <h2 id="s11-title">Quiero que entres con claridad, no con presión</h2>
+              <p class="lead" style="color: rgba(253,251,247,.75); max-width: 640px; margin-inline: auto">
+                Si pagas con el pago único (€1333), tienes 14 días desde el inicio del programa para solicitar la devolución si sientes que el proceso no encaja contigo, según las condiciones que te detallaremos por escrito antes de inscribirte.
+              </p>
+
+              <div class="guarantee-badges">
+                <span class="guarantee-badge"><span class="material-symbols-outlined" aria-hidden="true">verified</span>Garantía de 14 días</span>
+                <span class="guarantee-badge"><span class="material-symbols-outlined" aria-hidden="true">groups</span>Máx. 18 plazas</span>
+                <span class="guarantee-badge"><span class="material-symbols-outlined" aria-hidden="true">videocam</span>Online, por videollamada</span>
+              </div>
+
+              <div class="guarantee-facts">
+                <div><span>Plazas disponibles</span><span>Te lo confirmamos al hablar contigo</span></div>
+                <div><span>Cierre de inscripciones</span><span>Por confirmar</span></div>
+                <div><span>Inicio de cohorte</span><span>Por confirmar</span></div>
+              </div>
+              <!-- TODO cliente: sustituir por fecha de cierre, fecha de inicio y plazas restantes reales antes de publicar -->
+
+              <p style="color: rgba(253,251,247,.75)">Si algo en ti reconoce que este es el momento, puedes dar el paso ahora.</p>
+
+              <div class="btn-row" style="justify-content: center; margin-top: var(--space-5)">
+                <a href="#contacto" class="btn btn-ghost-light">
+                  Entrar en la cohorte
+                  <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 12. CIERRE Y CONTACTO ============ -->
+      <section id="contacto" class="closing" aria-labelledby="s12-title">
+        <div class="container">
+          <svg class="motif-butterfly gold" style="top: 0; left: 50%; transform: translateX(-50%)" aria-hidden="true">
+            <use href="#butterfly" width="220" height="220" />
+          </svg>
+          <div class="relative">
+            <h2 id="s12-title" class="visually-hidden">Cierre</h2>
+            <div class="closing-quote">
+              <p>Hay cosas que no cambian porque las entiendas mejor.</p>
+              <p>Cambian cuando puedes mirarlas con honestidad, sostenerlas en el cuerpo y dejar de vivir desde respuestas que ya no corresponden a quien eres hoy.</p>
+              <p>Si has llegado hasta aquí leyendo, quizá una parte de ti ya sabe que no necesitas más información. Necesitas un espacio donde atravesar, con acompañamiento, lo que llevas tiempo intuyendo.</p>
+            </div>
+
+            <div class="closing-signature">
+              <img src="./src/assets/img/transi-sonrisa.jpg" class="warm-filter" alt="" loading="lazy" />
+              <span>Soy Transi. Si este proceso es para ti, estaré acompañándote de cerca.</span>
+            </div>
+
+            <div class="btn-row" style="justify-content: center; margin-bottom: var(--space-7)">
+              <a href="#inversion" class="btn btn-primary">Solicitar plaza</a>
+              <a href="#hablar" class="btn btn-outline">Hablar con Transi antes</a>
+            </div>
+
+            <p class="ethics-note">
+              <strong>Disclaimer ético:</strong> Reencuentro con tu Ser 2026 es un programa de acompañamiento psicológico y desarrollo personal en formato grupal e individual. No sustituye una psicoterapia individual, diagnóstico médico, tratamiento psiquiátrico ni intervención en crisis. La participación estará sujeta a criterios de idoneidad y cuidado del grupo. Si estás en tratamiento médico o psicológico, se recomienda valorar la compatibilidad antes de inscribirte.
+            </p>
+          </div>
+        </div>
       </section>
     </main>
+
+    <footer class="site-footer">
+      <div class="container-wide footer-grid">
+        <span class="footer-meta">© 2026 Transi Aracil · Transi Psicología Integral</span>
+        <ul class="footer-links">
+          <!-- TODO cliente: enlazar a las páginas legales reales antes de publicar -->
+          <li><a href="#">Política de privacidad</a></li>
+          <li><a href="#">Términos y condiciones</a></li>
+          <li><a href="#">Política de reembolso</a></li>
+          <li><a href="#">Aviso legal</a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <div class="sticky-cta" id="stickyCta">
+      <a href="#inversion">
+        Quiero asegurar mi plaza
+        <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+      </a>
+    </div>
+
+    <div class="lightbox" id="videoLightbox" role="dialog" aria-modal="true" aria-label="Reproductor de vídeo">
+      <div class="lightbox-content">
+        <button class="lightbox-close" id="lightboxClose" type="button">
+          <span class="material-symbols-outlined" aria-hidden="true">close</span>
+          Cerrar
+        </button>
+        <div class="lightbox-inner">
+          <div id="lightboxVideoSlot"></div>
+        </div>
+        <a class="lightbox-fallback" id="lightboxFallback" target="_blank" rel="noopener">
+          ¿No carga el vídeo? Verlo directamente en <span id="lightboxFallbackProvider"></span>
+        </a>
+      </div>
+    </div>
 
     <script src="./src/main.js"></script>
   </body>
